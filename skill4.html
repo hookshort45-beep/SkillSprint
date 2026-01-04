@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>SkillSprint – Micro-Projects for Students & SMEs</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+:root{
+--primary:#2563eb;
+--bg:#f8fafc;
+--text:#0f172a;
+--muted:#475569;
+--border:#e2e8f0;
+--card:#ffffff;
+--success:#22c55e;
+--radius:14px;
+--shadow:0 10px 25px rgba(0,0,0,0.08);
+--font:system-ui,-apple-system,"Segoe UI",sans-serif;
+}
+
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.5}
+.shell{max-width:1150px;margin:auto;padding:20px 20px 60px}
+
+/* HEADER */
+header{
+display:flex;justify-content:space-between;align-items:center;
+background:var(--card);padding:18px 24px;
+border-radius:16px;border:1px solid var(--border);
+box-shadow:var(--shadow);position:sticky;top:10px;z-index:100
+}
+.logo{font-weight:800;font-size:20px;color:var(--primary)}
+nav{display:flex;gap:18px;font-size:14px}
+nav a{text-decoration:none;color:inherit}
+.cta{background:var(--primary);color:#fff;padding:8px 14px;border-radius:999px;font-weight:600}
+
+/* HERO */
+.hero{margin-top:40px}
+.hero h1{font-size:40px;font-weight:800}
+.hero h1 span{color:var(--primary)}
+.hero p{margin-top:10px;color:var(--muted);max-width:650px}
+
+/* SECTIONS */
+section{margin-top:60px}
+h2{font-size:26px;margin-bottom:10px}
+.sub{color:var(--muted);font-size:14px;margin-bottom:20px}
+
+/* STEPS */
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.step{
+background:#fff;border-radius:12px;padding:18px;
+border:1px solid var(--border);box-shadow:var(--shadow)
+}
+.step span{
+display:inline-flex;width:28px;height:28px;
+background:var(--primary);color:#fff;
+border-radius:999px;align-items:center;justify-content:center;
+font-weight:700;margin-bottom:10px
+}
+
+/* TAGS */
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin-top:8px}
+.tag{
+font-size:12px;padding:4px 10px;border-radius:999px;
+background:#eff6ff;border:1px solid #bfdbfe;color:#1e3a8a
+}
+
+/* CASES */
+.case{
+background:#f1f5f9;border-radius:12px;padding:18px;
+color:var(--muted);margin-bottom:16px
+}
+.case strong{color:var(--text)}
+
+/* FORM */
+.form-wrap{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.form-box{
+background:#fff;border-radius:16px;
+border:1px solid var(--border);
+box-shadow:var(--shadow);padding:22px
+}
+.field{display:flex;flex-direction:column;margin-bottom:12px}
+label{font-size:13px;color:var(--muted)}
+input,select,textarea{
+margin-top:4px;padding:10px;border-radius:999px;
+border:1px solid var(--border);font-size:14px
+}
+textarea{border-radius:12px;resize:vertical;min-height:70px}
+button{
+background:var(--primary);color:#fff;
+border:none;padding:12px;border-radius:999px;
+font-weight:600;cursor:pointer;width:100%
+}
+button.loading{opacity:0.7;pointer-events:none}
+
+/* SUCCESS */
+.success-box{
+background:#fff;border-radius:16px;
+border:1px solid #bbf7d0;
+box-shadow:var(--shadow);
+padding:30px;text-align:center;
+animation:fadeIn .5s ease
+}
+.hidden{display:none}
+.ref{font-weight:800;font-size:20px;color:#14532d;margin:6px 0}
+
+/* CHECK */
+.checkmark{
+width:70px;height:70px;
+stroke:var(--success);stroke-width:4;
+margin:auto
+}
+.checkmark-circle{
+stroke-dasharray:157;stroke-dashoffset:157;
+animation:circle .6s ease forwards
+}
+.checkmark-check{
+stroke-dasharray:48;stroke-dashoffset:48;
+animation:check .3s ease forwards .6s
+}
+
+@keyframes circle{to{stroke-dashoffset:0}}
+@keyframes check{to{stroke-dashoffset:0}}
+@keyframes fadeIn{from{opacity:0;transform:translateY(10px)}to{opacity:1}}
+
+footer{text-align:center;margin-top:60px;color:var(--muted);font-size:13px}
+@media(max-width:800px){.form-wrap{grid-template-columns:1fr}}
+</style>
+</head>
+
+<body>
+<div class="shell">
+
+<header>
+<div class="logo">SkillSprint</div>
+<nav>
+<a href="#how">How it works</a>
+<a href="#cases">Examples</a>
+<a href="#apply" class="cta">Apply / Post</a>
+</nav>
+</header>
+
+<section class="hero">
+<h1>Short projects. <span>Real experience.</span></h1>
+<p>
+SkillSprint connects students with local SMEs for short, paid micro-projects.
+No long hiring. No unpaid internships. Just real outcomes.
+</p>
+</section>
+
+<section id="how">
+<h2>How SkillSprint Works</h2>
+<p class="sub">Project-based, curated, and outcome-focused.</p>
+
+<div class="steps">
+<div class="step"><span>1</span><strong>Define a micro-project</strong><br>Clear scope, timeline, and budget.</div>
+<div class="step"><span>2</span><strong>Apply & review</strong><br>Students apply. Coordinator reviews.</div>
+<div class="step"><span>3</span><strong>Match & execute</strong><br>Work delivered. Business pays.</div>
+</div>
+</section>
+
+<section id="cases">
+<h2>Example Micro-Projects</h2>
+<p class="sub">Illustrative pilot cases.</p>
+
+<div class="case">
+<strong>Hair Salon – Bayreuth</strong><br><br>
+Filtered Praktikum applications and scheduled trial shifts.<br>
+<strong>Duration:</strong> 1 week · <strong>Budget:</strong> €80
+<div class="tags">
+<span class="tag">Recruiting</span><span class="tag">Admin</span>
+</div>
+</div>
+
+<div class="case">
+<strong>Alay Sandhi – B.Sc Mechatronics (TH Deggendorf)</strong><br><br>
+Short technical task → <strong>3-month mini-job</strong> at
+<strong>ProCade GmbH, Munich</strong>.
+<div class="tags">
+<span class="tag">Technical</span><span class="tag">Repeat collaboration</span>
+</div>
+</div>
+</section>
+
+<section id="apply">
+<h2>Apply or Post a Project</h2>
+<p class="sub">Pilot MVP · Manual review · Transparent process</p>
+
+<div class="form-wrap">
+
+<form class="form-box" id="applyForm">
+<div class="field">
+<label>I am a</label>
+<select id="role">
+<option>Student</option>
+<option>Business</option>
+</select>
+</div>
+
+<div class="field">
+<label>Name</label>
+<input required>
+</div>
+
+<div class="field">
+<label>Email</label>
+<input type="email" required>
+</div>
+
+<div class="field">
+<label id="extraLabel">University / Skills</label>
+<input id="extraField">
+</div>
+
+<div class="field">
+<label>Message</label>
+<textarea></textarea>
+</div>
+
+<button type="submit" id="submitBtn">Submit</button>
+<p class="sub">All submissions are manually reviewed before matching.</p>
+</form>
+
+<div id="success" class="success-box hidden">
+<svg class="checkmark" viewBox="0 0 52 52">
+<circle class="checkmark-circle" cx="26" cy="26" r="25" fill="none"/>
+<path class="checkmark-check" fill="none" d="M14 27 l7 7 l16 -16"/>
+</svg>
+<h3>Application received</h3>
+<p>Your application number</p>
+<div class="ref" id="ref"></div>
+<p id="roleMsg" class="sub"></p>
+<p class="sub">Submitted on <span id="time"></span></p>
+</div>
+
+</div>
+</section>
+
+<footer>
+SkillSprint MVP · Entrepreneurial Project · OTH Amberg-Weiden
+</footer>
+
+</div>
+
+<script>
+const form=document.getElementById("applyForm");
+const success=document.getElementById("success");
+const ref=document.getElementById("ref");
+const role=document.getElementById("role");
+const roleMsg=document.getElementById("roleMsg");
+const time=document.getElementById("time");
+const btn=document.getElementById("submitBtn");
+const extraLabel=document.getElementById("extraLabel");
+
+role.addEventListener("change",()=>{
+extraLabel.textContent=role.value==="Student"
+?"University / Skills"
+:"Business type / Location";
+});
+
+form.addEventListener("submit",e=>{
+e.preventDefault();
+btn.textContent="Submitting…";
+btn.classList.add("loading");
+
+setTimeout(()=>{
+const id="SS-"+Math.floor(100000+Math.random()*900000);
+ref.textContent=id;
+time.textContent=new Date().toLocaleString();
+roleMsg.textContent=role.value==="Student"
+?"We will notify you when suitable micro-projects are available."
+:"We will review your project and suggest suitable students.";
+form.style.display="none";
+success.classList.remove("hidden");
+},1200);
+});
+</script>
+
+</body>
+</html>
